@@ -1,0 +1,736 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Política de Privacidade - Thymos Consultoria</title>
+    <meta name="description" content="Política de Privacidade da Thymos Consultoria em conformidade com a LGPD. Saiba como protegemos seus dados pessoais.">
+    
+    <!-- Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Inter', sans-serif;
+            line-height: 1.6;
+            color: #1e293b;
+            background: #f8fafc;
+        }
+
+        .container {
+            max-width: 900px;
+            margin: 0 auto;
+            padding: 0 20px;
+        }
+
+        /* Header */
+        .header {
+            background: white;
+            border-bottom: 1px solid #e2e8f0;
+            padding: 1rem 0;
+            position: sticky;
+            top: 0;
+            z-index: 100;
+        }
+
+        .header-content {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        .logo {
+            display: flex;
+            align-items: center;
+            font-size: 1.5rem;
+            font-weight: 700;
+            color: #1e40af;
+            text-decoration: none;
+        }
+
+        .logo-icon {
+            width: 40px;
+            height: 40px;
+            background: linear-gradient(135deg, #3b82f6, #1e40af);
+            border-radius: 8px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            margin-right: 12px;
+            color: white;
+            font-weight: 800;
+        }
+
+        .back-btn {
+            background: #f1f5f9;
+            color: #64748b;
+            padding: 8px 16px;
+            border-radius: 8px;
+            text-decoration: none;
+            font-size: 0.9rem;
+            font-weight: 500;
+            transition: all 0.3s;
+            display: flex;
+            align-items: center;
+            gap: 8px;
+        }
+
+        .back-btn:hover {
+            background: #e2e8f0;
+            color: #475569;
+        }
+
+        /* Main Content */
+        .main {
+            padding: 3rem 0;
+        }
+
+        .page-header {
+            text-align: center;
+            margin-bottom: 3rem;
+        }
+
+        .page-title {
+            font-size: 2.5rem;
+            font-weight: 800;
+            color: #1e293b;
+            margin-bottom: 1rem;
+        }
+
+        .page-subtitle {
+            font-size: 1.1rem;
+            color: #64748b;
+            max-width: 600px;
+            margin: 0 auto;
+        }
+
+        .last-updated {
+            display: inline-block;
+            background: #3b82f6;
+            color: white;
+            padding: 4px 12px;
+            border-radius: 20px;
+            font-size: 0.8rem;
+            font-weight: 500;
+            margin-top: 1rem;
+        }
+
+        /* Navigation Index */
+        .nav-index {
+            background: white;
+            border-radius: 12px;
+            padding: 2rem;
+            margin-bottom: 2rem;
+            box-shadow: 0 4px 12px rgba(0, 0, 0, 0.05);
+        }
+
+        .nav-index h3 {
+            font-size: 1.25rem;
+            font-weight: 700;
+            margin-bottom: 1rem;
+            color: #1e293b;
+        }
+
+        .nav-list {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 0.5rem;
+            list-style: none;
+        }
+
+        .nav-list li a {
+            display: block;
+            color: #3b82f6;
+            text-decoration: none;
+            padding: 8px 12px;
+            border-radius: 6px;
+            font-size: 0.95rem;
+            transition: background 0.3s;
+        }
+
+        .nav-list li a:hover {
+            background: #eff6ff;
+        }
+
+        /* Sections */
+        .section {
+            background: white;
+            border-radius: 12px;
+            padding: 2rem;
+            margin-bottom: 2rem;
+            box-shadow: 0 4px 12px rgba(0, 0, 0, 0.05);
+        }
+
+        .section-header {
+            display: flex;
+            align-items: center;
+            margin-bottom: 1.5rem;
+        }
+
+        .section-number {
+            background: linear-gradient(135deg, #3b82f6, #1e40af);
+            color: white;
+            width: 32px;
+            height: 32px;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-weight: 700;
+            font-size: 0.9rem;
+            margin-right: 12px;
+        }
+
+        .section h2 {
+            font-size: 1.5rem;
+            font-weight: 700;
+            color: #1e293b;
+            margin: 0;
+        }
+
+        .section h3 {
+            font-size: 1.25rem;
+            font-weight: 600;
+            color: #374151;
+            margin: 1.5rem 0 1rem 0;
+        }
+
+        .section h4 {
+            font-size: 1.1rem;
+            font-weight: 600;
+            color: #4b5563;
+            margin: 1rem 0 0.5rem 0;
+        }
+
+        .section p {
+            color: #64748b;
+            margin-bottom: 1rem;
+        }
+
+        .section ul {
+            margin: 1rem 0;
+            padding-left: 1.5rem;
+        }
+
+        .section li {
+            color: #64748b;
+            margin-bottom: 0.5rem;
+        }
+
+        /* Special Boxes */
+        .info-box {
+            padding: 1.5rem;
+            border-radius: 8px;
+            margin: 1.5rem 0;
+        }
+
+        .info-box.warning {
+            background: #fef3c7;
+            border-left: 4px solid #f59e0b;
+        }
+
+        .info-box.success {
+            background: #dcfce7;
+            border-left: 4px solid #10b981;
+        }
+
+        .info-box.danger {
+            background: #fee2e2;
+            border-left: 4px solid #ef4444;
+        }
+
+        .info-box.info {
+            background: #dbeafe;
+            border-left: 4px solid #3b82f6;
+        }
+
+        .info-box h4 {
+            font-weight: 600;
+            margin-bottom: 0.5rem;
+        }
+
+        .info-box.warning h4 { color: #92400e; }
+        .info-box.success h4 { color: #065f46; }
+        .info-box.danger h4 { color: #991b1b; }
+        .info-box.info h4 { color: #1e40af; }
+
+        .info-box p {
+            margin: 0;
+            font-size: 0.95rem;
+        }
+
+        .info-box.warning p { color: #92400e; }
+        .info-box.success p { color: #065f46; }
+        .info-box.danger p { color: #991b1b; }
+        .info-box.info p { color: #1e40af; }
+
+        /* Legal Basis Cards */
+        .legal-cards {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 1rem;
+            margin: 1.5rem 0;
+        }
+
+        .legal-card {
+            border: 2px solid #e5e7eb;
+            border-radius: 8px;
+            padding: 1.5rem;
+        }
+
+        .legal-card.basic {
+            border-color: #3b82f6;
+            background: #eff6ff;
+        }
+
+        .legal-card.sensitive {
+            border-color: #f59e0b;
+            background: #fef3c7;
+        }
+
+        .legal-card.safety {
+            border-color: #10b981;
+            background: #ecfdf5;
+        }
+
+        .legal-card h4 {
+            margin-bottom: 0.5rem;
+            font-weight: 600;
+        }
+
+        .legal-card.basic h4 { color: #1e40af; }
+        .legal-card.sensitive h4 { color: #92400e; }
+        .legal-card.safety h4 { color: #065f46; }
+
+        .legal-card p {
+            font-size: 0.9rem;
+            margin: 0;
+        }
+
+        .legal-card.basic p { color: #1e40af; }
+        .legal-card.sensitive p { color: #92400e; }
+        .legal-card.safety p { color: #065f46; }
+
+        /* Rights Grid */
+        .rights-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 1rem;
+            margin: 1.5rem 0;
+        }
+
+        .right-item {
+            background: #f8fafc;
+            border: 1px solid #e2e8f0;
+            border-radius: 8px;
+            padding: 1rem;
+        }
+
+        .right-item h4 {
+            color: #3b82f6;
+            font-weight: 600;
+            font-size: 1rem;
+            margin-bottom: 0.5rem;
+        }
+
+        .right-item p {
+            font-size: 0.9rem;
+            color: #64748b;
+            margin: 0;
+        }
+
+        /* Contact Section */
+        .contact-info {
+            background: linear-gradient(135deg, #1e40af, #3b82f6);
+            color: white;
+            border-radius: 12px;
+            padding: 2rem;
+            text-align: center;
+        }
+
+        .contact-info h3 {
+            color: white;
+            margin-bottom: 1rem;
+        }
+
+        .contact-info p {
+            color: #dbeafe;
+            margin-bottom: 0.5rem;
+        }
+
+        .contact-info strong {
+            color: white;
+        }
+
+        /* Footer */
+        .footer {
+            background: #1e293b;
+            color: white;
+            padding: 2rem 0;
+            text-align: center;
+            margin-top: 3rem;
+        }
+
+        .footer p {
+            color: #94a3b8;
+            margin-bottom: 0.5rem;
+        }
+
+        /* Mobile Responsive */
+        @media (max-width: 768px) {
+            .container {
+                padding: 0 15px;
+            }
+
+            .header-content {
+                flex-direction: column;
+                gap: 1rem;
+            }
+
+            .page-title {
+                font-size: 2rem;
+            }
+
+            .nav-list {
+                grid-template-columns: 1fr;
+            }
+
+            .legal-cards,
+            .rights-grid {
+                grid-template-columns: 1fr;
+            }
+
+            .section {
+                padding: 1.5rem;
+            }
+        }
+    </style>
+</head>
+<body>
+    <!-- Header -->
+    <header class="header">
+        <div class="container">
+            <div class="header-content">
+                <a href="/" class="logo">
+                    <div class="logo-icon">T</div>
+                    Thymos Consultoria
+                </a>
+                <a href="/" class="back-btn">
+                    ← Voltar ao Site
+                </a>
+            </div>
+        </div>
+    </header>
+
+    <!-- Main Content -->
+    <main class="main">
+        <div class="container">
+            <!-- Page Header -->
+            <div class="page-header">
+                <h1 class="page-title">Política de Privacidade</h1>
+                <p class="page-subtitle">
+                    Transparência total sobre como coletamos, usamos e protegemos seus dados pessoais, 
+                    em conformidade com a Lei Geral de Proteção de Dados (LGPD).
+                </p>
+                <div class="last-updated">Atualizado em 10 de setembro de 2025</div>
+            </div>
+
+            <!-- Navigation Index -->
+            <nav class="nav-index">
+                <h3>Índice</h3>
+                <ol class="nav-list">
+                    <li><a href="#responsavel">Responsável pelo Tratamento</a></li>
+                    <li><a href="#dados-coletados">Dados Coletados</a></li>
+                    <li><a href="#finalidades">Finalidades do Tratamento</a></li>
+                    <li><a href="#base-legal">Base Legal</a></li>
+                    <li><a href="#compartilhamento">Compartilhamento</a></li>
+                    <li><a href="#seguranca">Medidas de Segurança</a></li>
+                    <li><a href="#direitos">Seus Direitos</a></li>
+                    <li><a href="#contato">Contato</a></li>
+                </ol>
+            </nav>
+
+            <!-- Section 1: Responsável -->
+            <section id="responsavel" class="section">
+                <div class="section-header">
+                    <div class="section-number">1</div>
+                    <h2>Responsável pelo Tratamento</h2>
+                </div>
+                <p><strong>Thymos Consultoria</strong> é a responsável pelo tratamento dos seus dados pessoais para as finalidades descritas nesta política.</p>
+                
+                <h3>Dados de Contato:</h3>
+                <ul>
+                    <li><strong>E-mail:</strong> contato@thymosmental.com.br</li>
+                    <li><strong>Telefone:</strong> (11) 99999-9999</li>
+                    <li><strong>Encarregado de Dados:</strong> marcoassis@thymosmental.com.br</li>
+                </ul>
+
+                <div class="info-box info">
+                    <h4>Nosso Compromisso</h4>
+                    <p>Cuidamos da saúde emocional dos colaboradores com o mesmo cuidado que dedicamos à proteção dos seus dados pessoais.</p>
+                </div>
+            </section>
+
+            <!-- Section 2: Dados Coletados -->
+            <section id="dados-coletados" class="section">
+                <div class="section-header">
+                    <div class="section-number">2</div>
+                    <h2>Dados Coletados</h2>
+                </div>
+                
+                <h3>Dados Básicos (Site)</h3>
+                <ul>
+                    <li>Nome e e-mail (formulários de contato)</li>
+                    <li>Empresa e cargo (demonstrações)</li>
+                    <li>Dados de navegação (cookies técnicos)</li>
+                </ul>
+
+                <h3>Dados do Sistema (Clientes)</h3>
+                <ul>
+                    <li>Informações de cadastro e perfil profissional</li>
+                    <li>Dados organizacionais (empresa, departamento, turno)</li>
+                    <li>Respostas aos testes emocionais</li>
+                    <li>Logs de acesso e auditoria</li>
+                </ul>
+
+                <div class="info-box warning">
+                    <h4>Dados Sensíveis</h4>
+                    <p>As respostas dos testes emocionais são consideradas dados sensíveis e são tratadas com proteção especial, requerendo consentimento específico.</p>
+                </div>
+            </section>
+
+            <!-- Section 3: Finalidades -->
+            <section id="finalidades" class="section">
+                <div class="section-header">
+                    <div class="section-number">3</div>
+                    <h2>Finalidades do Tratamento</h2>
+                </div>
+
+                <h3>Monitoramento e Segurança</h3>
+                <ul>
+                    <li>Avaliação do estado emocional dos colaboradores</li>
+                    <li>Prevenção de riscos psicossociais no trabalho</li>
+                    <li>Geração de alertas automáticos de segurança</li>
+                    <li>Apoio à tomada de decisões gerenciais</li>
+                </ul>
+
+                <h3>Gestão e Relatórios</h3>
+                <ul>
+                    <li>Relatórios gerenciais para empresas clientes</li>
+                    <li>Análises estatísticas agregadas e anônimas</li>
+                    <li>Compliance e auditoria de segurança</li>
+                    <li>Melhoria contínua do produto e serviços</li>
+                </ul>
+
+                <div class="info-box success">
+                    <h4>Análise Anônima</h4>
+                    <p>Utilizamos os dados para análise de comportamento e perfil social de forma agregada e anônima, visando entender como a demanda do trabalho afeta a vida e desempenho dos funcionários.</p>
+                </div>
+            </section>
+
+            <!-- Section 4: Base Legal -->
+            <section id="base-legal" class="section">
+                <div class="section-header">
+                    <div class="section-number">4</div>
+                    <h2>Base Legal (LGPD)</h2>
+                </div>
+
+                <div class="legal-cards">
+                    <div class="legal-card basic">
+                        <h4>Dados Básicos</h4>
+                        <p><strong>Art. 7º, II:</strong> Execução de contrato do qual seja parte o titular dos dados</p>
+                    </div>
+
+                    <div class="legal-card sensitive">
+                        <h4>Dados Sensíveis</h4>
+                        <p><strong>Art. 11, II, alínea "a":</strong> Consentimento específico e destacado do titular</p>
+                    </div>
+
+                    <div class="legal-card safety">
+                        <h4>Segurança do Trabalho</h4>
+                        <p><strong>Art. 7º, VIII:</strong> Proteção da vida e incolumidade física do titular</p>
+                    </div>
+                </div>
+
+                <div class="info-box info">
+                    <h4>Consentimento Revogável</h4>
+                    <p>Você pode revogar seu consentimento para tratamento de dados sensíveis a qualquer momento, através das configurações de privacidade no sistema ou entrando em contato conosco.</p>
+                </div>
+            </section>
+
+            <!-- Section 5: Compartilhamento -->
+            <section id="compartilhamento" class="section">
+                <div class="section-header">
+                    <div class="section-number">5</div>
+                    <h2>Compartilhamento de Dados</h2>
+                </div>
+
+                <div class="info-box danger">
+                    <h4>Política de Não Compartilhamento</h4>
+                    <p>Seus dados NÃO são vendidos ou compartilhados com terceiros para fins comerciais.</p>
+                </div>
+
+                <h3>Compartilhamento Autorizado Apenas:</h3>
+                <ul>
+                    <li><strong>Empresas cliente:</strong> Relatórios agregados e anônimos conforme contrato</li>
+                    <li><strong>Obrigações legais:</strong> Quando exigido por autoridades competentes</li>
+                    <li><strong>Prestadores de serviço:</strong> Fornecedores técnicos sob contrato de confidencialidade</li>
+                </ul>
+            </section>
+
+            <!-- Section 6: Segurança -->
+            <section id="seguranca" class="section">
+                <div class="section-header">
+                    <div class="section-number">6</div>
+                    <h2>Medidas de Segurança</h2>
+                </div>
+
+                <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 1.5rem;">
+                    <div>
+                        <h3>Segurança Técnica</h3>
+                        <ul>
+                            <li>Criptografia HTTPS em trânsito</li>
+                            <li>Controle de acesso baseado em perfis</li>
+                            <li>Logs de auditoria completos</li>
+                            <li>Backup automatizado diário</li>
+                            <li>Infraestrutura em nuvem segura</li>
+                        </ul>
+                    </div>
+
+                    <div>
+                        <h3>Segurança Administrativa</h3>
+                        <ul>
+                            <li>Acesso limitado por necessidade</li>
+                            <li>Treinamento da equipe em LGPD</li>
+                            <li>Monitoramento contínuo</li>
+                            <li>Revisão anual de segurança</li>
+                            <li>Plano de resposta a incidentes</li>
+                        </ul>
+                    </div>
+                </div>
+
+                <div class="info-box success">
+                    <h4>Retenção de Dados</h4>
+                    <p>Os dados são mantidos por <strong>5 anos</strong> após o fim da relação de trabalho, conforme exigências legais de segurança do trabalho e auditoria.</p>
+                </div>
+            </section>
+
+            <!-- Section 7: Direitos -->
+            <section id="direitos" class="section">
+                <div class="section-header">
+                    <div class="section-number">7</div>
+                    <h2>Seus Direitos (Art. 18 da LGPD)</h2>
+                </div>
+
+                <div class="rights-grid">
+                    <div class="right-item">
+                        <h4>Confirmação</h4>
+                        <p>Saber se seus dados estão sendo tratados</p>
+                    </div>
+                    <div class="right-item">
+                        <h4>Acesso</h4>
+                        <p>Consultar seus dados pessoais</p>
+                    </div>
+                    <div class="right-item">
+                        <h4>Correção</h4>
+                        <p>Corrigir dados incompletos ou incorretos</p>
+                    </div>
+                    <div class="right-item">
+                        <h4>Anonimização</h4>
+                        <p>Tornar anônimos dados desnecessários</p>
+                    </div>
+                    <div class="right-item">
+                        <h4>Portabilidade</h4>
+                        <p>Transferir dados para outro fornecedor</p>
+                    </div>
+                    <div class="right-item">
+                        <h4>Eliminação</h4>
+                        <p>Excluir dados tratados com seu consentimento</p>
+                    </div>
+                    <div class="right-item">
+                        <h4>Revogação</h4>
+                        <p>Retirar consentimento a qualquer momento</p>
+                    </div>
+                    <div class="right-item">
+                        <h4>Informações</h4>
+                        <p>Sobre compartilhamento e consequências</p>
+                    </div>
+                </div>
+
+                <div class="info-box success">
+                    <h4>Como Exercer Seus Direitos</h4>
+                    <p>Entre em contato conosco através dos canais abaixo. <strong>Prazo de resposta: até 15 dias.</strong></p>
+                </div>
+            </section>
+
+            <!-- Section 8: Contato -->
+            <section id="contato" class="section">
+                <div class="section-header">
+                    <div class="section-number">8</div>
+                    <h2>Canal de Contato</h2>
+                </div>
+
+                <div class="contact-info">
+                    <h3>Dúvidas sobre Privacidade</h3>
+                    <p>Para exercer seus direitos ou esclarecer questões sobre tratamento de dados:</p>
+                    <p><strong>E-mail:</strong> marcoassis@thymosmental.com.br</p>
+                    <p><strong>Assunto:</strong> "LGPD - [Tipo de Solicitação]"</p>
+                    <p><strong>Prazo de resposta:</strong> até 15 dias úteis</p>
+                </div>
+            </section>
+        </div>
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <p>Esta Política de Privacidade está em conformidade com a Lei Geral de Proteção de Dados (LGPD - Lei 13.709/2018)</p>
+            <p><strong>Thymos Consultoria</strong> - Cuidando do bem-estar emocional no ambiente de trabalho</p>
+            <p style="font-size: 0.8rem; margin-top: 1rem;">Documento atualizado em 10 de setembro de 2025 | Versão 1.0</p>
+        </div>
+    </footer>
+
+    <script>
+        // Smooth scroll para navegação interna
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function (e) {
+                e.preventDefault();
+                const target = document.querySelector(this.getAttribute('href'));
+                if (target) {
+                    target.scrollIntoView({
+                        behavior: 'smooth',
+                        block: 'start'
+                    });
+                }
+            });
+        });
+
+        // Destacar seção ativa na navegação
+        window.addEventListener('scroll', function() {
+            const sections = document.querySelectorAll('section[id]');
+            const navLinks = document.querySelectorAll('.nav-list a');
+            
+            let current = '';
+            sections.forEach(section => {
+                const sectionTop = section.offsetTop - 100;
+                if (window.scrollY >= sectionTop) {
+                    current = section.getAttribute('id');
+                }
+            });
+
+            navLinks.forEach(link => {
+                link.style.background = '';
+                if (link.getAttribute('href') === '#' + current) {
+                    link.style.background = '#eff6ff';
+                }
+            });
+        });
+    </script>
+</body>
+</html>
