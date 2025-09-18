@@ -268,3 +268,139 @@
                 });
             });
         }
+
+
+        function calcularImpacto() {
+            const setor = document.getElementById('setor-select').value;
+            const funcionarios = parseInt(document.getElementById('funcionarios-input').value) || 500;
+            
+            // Multiplicadores por setor (baseado em dados de mercado)
+            const multiplicadores = {
+                'industrial': { custo: 4800, economia: 0.72, roi: 15 },
+                'servicos': { custo: 3200, economia: 0.65, roi: 12 },
+                'logistica': { custo: 5200, economia: 0.75, roi: 18 },
+                'construcao': { custo: 4600, economia: 0.70, roi: 16 },
+                'saude': { custo: 6800, economia: 0.68, roi: 14 },
+                'ti': { custo: 4200, economia: 0.62, roi: 11 }
+            };
+            
+            const mult = multiplicadores[setor];
+            const custoAnual = (funcionarios * mult.custo);
+            const economia = custoAnual * mult.economia;
+            
+            // Atualizar valores na tela
+            document.getElementById('custo-atual').textContent = 
+                `R$ ${(custoAnual / 1000000).toFixed(1)} milhões`;
+            document.getElementById('economia-thymos').textContent = 
+                `R$ ${(economia / 1000000).toFixed(1)} milhões/ano`;
+            document.getElementById('roi-calculado').textContent = 
+                `${mult.roi}x`;
+        }
+        
+        // Calcular ao carregar a página
+        document.addEventListener('DOMContentLoaded', calcularImpacto);
+
+
+
+        function toggleFAQ(element) {
+            const answer = element.nextElementSibling;
+            const toggle = element.querySelector('.faq-toggle');
+            
+            // Close all other FAQs in the same category
+            const category = element.closest('.faq-categoria');
+            const otherAnswers = category.querySelectorAll('.faq-answer.active');
+            const otherToggles = category.querySelectorAll('.faq-toggle.active');
+            
+            otherAnswers.forEach(item => {
+                if (item !== answer) {
+                    item.classList.remove('active');
+                }
+            });
+            
+            otherToggles.forEach(item => {
+                if (item !== toggle) {
+                    item.classList.remove('active');
+                }
+            });
+            
+            // Toggle current FAQ
+            answer.classList.toggle('active');
+            toggle.classList.toggle('active');
+        }
+
+
+        // Inicia animações quando a página carrega
+        document.addEventListener('DOMContentLoaded', function() {
+            // Remover função do contador já que não usamos mais
+            console.log('Final CTA carregado com sucesso');
+        });
+
+        // Tracking de cliques nos botões
+        document.addEventListener('DOMContentLoaded', function() {
+            // Rastrear cliques no botão principal
+            const btnUrgente = document.querySelector('.btn-urgente');
+            if (btnUrgente) {
+                btnUrgente.addEventListener('click', function() {
+                    // Google Analytics event
+                    if (typeof gtag !== 'undefined') {
+                        gtag('event', 'click', {
+                            event_category: 'CTA',
+                            event_label: 'Botao Urgente - Ligar Agora',
+                            value: 1
+                        });
+                    }
+                });
+            }
+
+            // Rastrear cliques no botão final
+            const btnFinalUrgente = document.querySelector('.btn-final-urgente');
+            if (btnFinalUrgente) {
+                btnFinalUrgente.addEventListener('click', function() {
+                    if (typeof gtag !== 'undefined') {
+                        gtag('event', 'click', {
+                            event_category: 'CTA',
+                            event_label: 'Botao Final Urgente - Garantir Slot',
+                            value: 1
+                        });
+                    }
+                });
+            }
+
+            // Rastrear cliques no email
+            const btnEmail = document.querySelector('.btn-email');
+            if (btnEmail) {
+                btnEmail.addEventListener('click', function() {
+                    if (typeof gtag !== 'undefined') {
+                        gtag('event', 'click', {
+                            event_category: 'CTA',
+                            event_label: 'Botao Email',
+                            value: 1
+                        });
+                    }
+                });
+            }
+        });
+
+        // Scroll tracking para otimização
+        let scrollPercentages = [25, 50, 75, 90];
+        let trackedPercentages = [];
+
+        window.addEventListener('scroll', function() {
+            const scrollTop = window.pageYOffset || document.documentElement.scrollTop;
+            const documentHeight = document.documentElement.scrollHeight - window.innerHeight;
+            const scrollPercent = Math.floor((scrollTop / documentHeight) * 100);
+
+            scrollPercentages.forEach(percentage => {
+                if (scrollPercent >= percentage && !trackedPercentages.includes(percentage)) {
+                    trackedPercentages.push(percentage);
+                    
+                    if (typeof gtag !== 'undefined') {
+                        gtag('event', 'scroll', {
+                            event_category: 'Engagement',
+                            event_label: `Scroll ${percentage}%`,
+                            value: percentage
+                        });
+                    }
+                }
+            });
+        });
